@@ -5,8 +5,6 @@ cvd/
 *.zip
 
 # Ignore all model weight files
-*.pth
-models/
 
 # Ignore Jupyter notebook checkpoints
 .ipynb_checkpoints/
